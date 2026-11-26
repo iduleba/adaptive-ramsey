@@ -1,0 +1,21 @@
+ℹ [9047/9050] Built AdaptiveRamsey.Core (2.8s)
+info: AdaptiveRamsey/Core.lean:309:0: 'AdaptiveRamsey.causality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Core.lean:310:0: 'AdaptiveRamsey.no_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Core.lean:311:0: 'AdaptiveRamsey.exists_colouring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9048/9050] Built AdaptiveRamsey.Construction (13s)
+info: AdaptiveRamsey/Construction.lean:1348:0: 'AdaptiveRamsey.matching_strategies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1349:0: 'AdaptiveRamsey.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1350:0: 'AdaptiveRamsey.improved_ramsey_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1352:0: 'AdaptiveRamsey.dense_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1353:0: 'AdaptiveRamsey.round_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1354:0: 'AdaptiveRamsey.run_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1355:0: 'AdaptiveRamsey.exists_repairFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1356:0: 'AdaptiveRamsey.ball_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1357:0: 'AdaptiveRamsey.row_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1358:0: 'AdaptiveRamsey.factorial_real_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1359:0: 'AdaptiveRamsey.exists_large_array_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1360:0: 'AdaptiveRamsey.scheme_of_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdaptiveRamsey/Construction.lean:1361:0: 'AdaptiveRamsey.finite_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9049/9050] Built Solution (2.4s)
+info: Solution.lean:33:0: 'adaptiveRamseyHeadline' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9050 jobs).

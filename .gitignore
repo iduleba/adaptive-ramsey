@@ -1,0 +1,40 @@
+# Lean build artifacts and caches; keep lake-manifest.json tracked.
+.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+
+# Local configuration, credentials, and editor state
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__/
+.DS_Store
+
+# LaTeX intermediate files; keep .tex and .pdf documents.
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.lof
+*.lot
+
+# Retain the original verification evidence at repository root.
+!/build.log
+!/verification.log
+
+# Private development artifacts and archives
+*.zip
+/Pasted text*.txt
+/comparator-run/
